@@ -1,0 +1,13 @@
+{
+  "currency": "USD",
+  "budget": "30.00",
+  "rates": {
+    "compute_per_instance_hour": "0.048",
+    "storage_per_gb_month": "0.02",
+    "requests_per_1000": "0.004"
+  },
+  "scenarios": [
+    {"name": "Always on", "instance_hours": "720", "gb_months": "30", "requests": "42500"},
+    {"name": "Scheduled", "instance_hours": "350", "gb_months": "30", "requests": "42500"}
+  ]
+}
